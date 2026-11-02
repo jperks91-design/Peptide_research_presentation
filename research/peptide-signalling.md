@@ -26,17 +26,35 @@ Both diagrams are reproduced unchanged from OpenStax, *Biology 2e*, §3.4 ([sour
 
 ## How can peptides communicate?
 
-Some cells produce and release peptides that signal to other cells. Depending on the peptide, a signal can travel through the bloodstream to distant cells (**endocrine** signalling), act on nearby cells (**paracrine**), or act on the cell that released it (**autocrine**). A response depends on the target cell's receptors and internal signalling machinery.
+Some cells release peptides that act as chemical messengers. These messages can travel through the bloodstream to distant cells (**endocrine signalling**), act on nearby cells (**paracrine signalling**), or act on the cell that released them (**autocrine signalling**).
+
+A cell can respond only if it has a suitable **receptor—a protein that recognises the peptide—and the internal pathways needed to respond**. The same peptide can produce different effects in different types of cells.
+
+Responses may include changes in metabolism, the release of substances such as hormones, or changes in gene expression—which genes the cell uses to make proteins. These are possible responses, rather than a single pathway followed by every peptide.
+
+### Signalling routes
+
+![Comparison of chemical signalling routes: autocrine signals act on the releasing cell, paracrine signals act on nearby cells, and endocrine signals travel through the bloodstream to distant cells. A separate panel shows communication through gap junctions.](../presentation/assets/chemical-signalling-routes.jpg)
+
+*Chemical signalling routes. The autocrine, paracrine, and endocrine panels illustrate the three routes described above. The diagram also includes gap junctions, a separate form of communication outside this paragraph's scope. These are general routes for chemical signals, not just peptides. For an introductory slide, the three relevant panels can be used with the image identified as adapted if cropped.*
+
+Source: OpenStax, *Biology 2e*, [§9.1: Signaling Molecules and Cellular Receptors](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). Reproduced unchanged from `09_01_01_fix.jpg`; the source repository specifies **CC BY-NC-SA 4.0**. See the [asset credits and reuse terms](../presentation/assets/README.md#chemical-signalling-routes).
+
+### From receptor to response
 
 ```mermaid
-flowchart LR
-    A["Cell releases a peptide"] --> B["Peptide reaches a target cell"]
-    B --> C["Peptide binds a receptor"]
-    C --> D["Signals are passed inside the cell"]
-    D --> E["The cell produces a response"]
+flowchart TD
+    A["Cell releases a signalling peptide"] --> B["Peptide reaches a cell with a suitable receptor"]
+    B --> C["Peptide binds the receptor"]
+    C --> D["Signalling pathways inside the cell are activated"]
+    D --> E["Changes in metabolism"]
+    D --> F["Release of substances"]
+    D --> G["Changes in gene expression"]
 ```
 
-Responses vary with the peptide and cell. They can include changes in metabolism, secretion, or gene expression. The diagram is a simplified example, not a pathway shared by every peptide.
+*Simplified overview. The response depends on the peptide, receptor, and cell; not every response shown occurs.*
+
+For background on receptors and cellular responses, see OpenStax, *Biology 2e*, [§37.2: How Hormones Work](https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work) and [§9.3: Response to the Signal](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal).
 
 ## Where do peptides bind?
 
@@ -100,8 +118,11 @@ The **nucleolus** is a region inside the nucleus involved in producing component
 
 ## References consulted
 
-- OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins). [Source text and figure captions reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66442/index.cnxml), 2 November 2026. Supports the explanation of amino acids, peptide bonds, sequence, and structure; provides the two diagrams above.
+- OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins). [Source text and figure captions reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66442/index.cnxml), 2 November 2026. Supports the explanation of amino acids, peptide bonds, sequence, and structure; provides the peptide-bond and bovine-insulin diagrams above.
 - OpenStax, *Biology 2e*, [§37.1: Types of Hormones](https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66626/index.cnxml), 2 November 2026. Identifies oxytocin as a peptide hormone and provides examples of peptide hormones of different sizes.
+- OpenStax, *Biology 2e*, [§9.1: Signaling Molecules and Cellular Receptors](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). [Source text and figure caption reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66378/index.cnxml), 2 November 2026. Defines endocrine, paracrine, and autocrine signalling and provides the chemical-signalling-routes diagram.
+- OpenStax, *Biology 2e*, [§37.2: How Hormones Work](https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66628/index.cnxml), 2 November 2026. Supports the explanation of receptor-dependent target-cell responses.
+- OpenStax, *Biology 2e*, [§9.3: Response to the Signal](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66380/index.cnxml), 2 November 2026. Describes varied cellular responses, including changes in metabolism, protein synthesis, and gene expression.
 
 ## Starting points for references
 
