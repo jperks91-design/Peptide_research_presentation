@@ -58,32 +58,75 @@ For background on receptors and cellular responses, see OpenStax, *Biology 2e*, 
 
 ## Where do peptides bind?
 
-Many extracellular peptide hormones bind to receptors on the **cell surface**. These peptides are often water-soluble and do not readily cross the fatty cell membrane on their own. Binding changes the receptor's activity and can initiate a signalling pathway inside the cell. The original peptide generally does not need to enter the cell for this to happen.
+Many peptide hormones are water-soluble and do not readily cross the cell's fatty membrane. Instead, they bind to specific **receptors on the cell surface**. A receptor is a protein that recognises a signal and initiates a response.
+
+Binding changes the receptor's shape or activity, passing the message into the cell. The peptide generally does not need to enter the cell itself.
+
+Inside the cell, the message may travel through a chain of protein activations or through **second messengers**, such as cyclic AMP (**cAMP**) or calcium ions (**Ca²⁺**). The hormone is the **first messenger**; a second messenger carries or amplifies its signal inside the cell. Different receptors use different pathways, and not every peptide pathway uses cAMP.
+
+These pathways can change:
+
+- **Metabolism:** how the cell uses or stores nutrients.
+- **Secretion:** what substances the cell releases.
+- **Gene expression:** which genes the cell uses to make proteins.
+
+**A peptide does not usually need to enter the nucleus to influence it.** Signals starting at the cell surface can activate proteins that regulate gene expression.
+
+For comparison, steroid hormones such as testosterone are generally fat-soluble, allowing them to cross the membrane and bind to receptors inside the cell. These are usual patterns; hormone classification is based on chemical structure, rather than receptor location alone. For example, adrenaline acts at cell-surface receptors but is not a peptide, and thyroid hormones act through intracellular receptors but are not steroids.
 
 ```mermaid
 flowchart LR
-    A["Peptide outside the cell"] --> B["Cell-surface receptor"]
-    B --> C["Intracellular signalling"]
-    C --> D["Change in cell activity"]
-    C --> E["Signal can influence the nucleus"]
-    E --> F["Gene expression may change"]
+    A["Peptide outside the cell<br/>First messenger"] --> B["Binds a cell-surface receptor"]
+    B --> C["Protein activation and/or<br/>second messengers inside the cell"]
+    C --> D["Changes in metabolism or secretion"]
+    C --> E["Proteins that regulate genes are activated"]
+    E --> F["Gene expression can change in the nucleus"]
 ```
+
+*Simplified overview. The message can reach the nucleus without the original peptide entering it; the pathways and responses depend on the receptor and cell.*
+
+### A closer look at a cell-surface receptor
+
+![Four panels show a signal binding outside a cell, receptor activation across the membrane, addition of phosphate groups inside the cell, and activation of relay proteins that produce cellular responses.](../presentation/assets/cell-surface-receptor-activation.png)
+
+*One example: a receptor tyrosine kinase. The red signal molecules bind outside the membrane; the receptor activates purple relay proteins inside. The yellow P symbols represent phosphate groups added during activation. This illustration shows a pathway involving ligand-induced receptor pairing; it is not a step-by-step depiction of insulin receptor activation or a pathway shared by every peptide.*
+
+Source: OpenStax, *Biology 2e*, [§9.1: Signaling Molecules and Cellular Receptors](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). Credit: Rao, A., Ryan, K., Tag, A., Fletcher, S. and Hawkins, A., Department of Biology, Texas A&M University. Reproduced unchanged; see [asset credits and reuse terms](../presentation/assets/README.md#cell-surface-receptor-activation).
+
+For background on second messengers and intracellular signalling, see [§9.2: Propagation of the Signal](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal) and [§37.2: How Hormones Work](https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work).
 
 ## How is the signal reduced or stopped?
 
-Cells also have ways to control how strong a signal is and how long it lasts. In some pathways, activation can start processes that later reduce the same response. This is called **negative feedback**: part of the response acts to dampen the signalling pathway that produced it.
+The body controls signalling at several levels:
+
+- **Hormone release can decrease** when the original stimulus falls.
+- **Receptors can become less responsive** or less available on the cell surface.
+- **Enzymes can switch off intracellular signals**, for example by reversing protein activation or breaking down second messengers. Phosphatases remove phosphate groups from proteins, while phosphodiesterases can break down cAMP.
+- **The peptide can be broken down or cleared**, reducing exposure.
+
+Some of these processes involve **negative feedback**: an effect feeds back to reduce the process that produced it. Other processes simply terminate the signal. Feedback can regulate hormone release or act within a cell's signalling pathway; these are different levels of control.
+
+Insulin provides a clear example of feedback on hormone release:
 
 ```mermaid
-flowchart LR
-    A["Peptide binds receptor"] --> B["Cell signalling begins"]
-    B --> C["Cell response"]
-    B --> D["In some pathways:<br/>feedback mechanisms activate"]
-    D -->|"Dampens signalling"| B
+flowchart TD
+    A["Blood glucose rises"] --> B["Pancreatic beta cells release insulin"]
+    B --> C["Target tissues respond<br/>Blood glucose falls toward its usual range"]
+    C --> D["The stimulus for further insulin release decreases"]
+    D -->|"Reduces further release"| B
 ```
 
-Signals can also diminish when the peptide is removed or broken down, when a receptor becomes less responsive, or when processes inside the cell switch signalling molecules off. These are different ways of regulating a signal; they are not all necessarily negative feedback.
+*Negative feedback regulates the body's own insulin release. Reducing pancreatic insulin release does not stop insulin already injected from continuing to act.*
 
-The precise mechanisms and timing depend on the peptide, receptor, and cell. Binding does not automatically trigger a separate shutdown message in every pathway, and a reduction in signalling does not necessarily stop every effect immediately.
+![A diagram shows insulin helping lower blood glucose after it rises, and glucagon helping raise blood glucose after it falls.](../presentation/assets/insulin-glucagon-regulation.jpg)
+
+*Insulin and glucagon help regulate blood glucose. This illustration shows the complementary responses to rising and falling glucose; the flowchart above makes the reduction in the stimulus for insulin release explicit. It is a simplified overview, not a prediction of a fixed cycle or timing.*
+
+Source: OpenStax, *Biology 2e*, [§37.3: Regulation of Body Processes](https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes). Reproduced unchanged; see [asset credits and reuse terms](../presentation/assets/README.md#insulin-and-glucagon-regulation).
+
+These controls take time, and downstream effects can persist after the original signal diminishes. Binding does not automatically trigger a separate shutdown message in every pathway. The precise mechanisms and timing depend on the peptide, receptor, and cell.
+
+For background on feedback control of hormone release, see [§37.4: Regulation of Hormone Production](https://openstax.org/books/biology-2e/pages/37-4-regulation-of-hormone-production).
 
 ## Which receptors?
 
@@ -107,6 +150,15 @@ The **nucleolus** is a region inside the nucleus involved in producing component
 
 *Peptide* describes a molecule's structure; *hormone* describes a signalling role. Some peptides are hormones, and insulin is an example of both. Not all peptides are hormones, and not all hormones are peptides: cortisol, for example, is a steroid hormone.
 
+### Why is insulin both a peptide and a hormone?
+
+- **Peptide/protein describes its structure:** mature insulin contains **51 amino acids arranged in two chains**, linked by disulfide bonds. The A chain contains 21 amino acids and the B chain contains 30. See the [insulin chain diagram](../presentation/assets/bovine-insulin-amino-acid-chains.jpg) above; that illustration depicts bovine insulin, which also has this chain-length arrangement.
+- **Hormone describes its role:** pancreatic beta cells release insulin into the bloodstream to regulate activity in target tissues, including muscle, fat, and liver.
+
+Insulin is therefore a **peptide hormone**. The terms describe compatible features, rather than competing categories. Other hormones have different structures: testosterone is a steroid hormone, while adrenaline is an amino-acid-derived hormone.
+
+For background, see OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins), [§37.1: Types of Hormones](https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones), and [§37.3: Regulation of Body Processes](https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes).
+
 ## Suggested slide sequence
 
 1. **Structure:** show amino acids joined into a peptide chain.
@@ -123,6 +175,9 @@ The **nucleolus** is a region inside the nucleus involved in producing component
 - OpenStax, *Biology 2e*, [§9.1: Signaling Molecules and Cellular Receptors](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). [Source text and figure caption reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66378/index.cnxml), 2 November 2026. Defines endocrine, paracrine, and autocrine signalling and provides the chemical-signalling-routes diagram.
 - OpenStax, *Biology 2e*, [§37.2: How Hormones Work](https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66628/index.cnxml), 2 November 2026. Supports the explanation of receptor-dependent target-cell responses.
 - OpenStax, *Biology 2e*, [§9.3: Response to the Signal](https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66380/index.cnxml), 2 November 2026. Describes varied cellular responses, including changes in metabolism, protein synthesis, and gene expression.
+- OpenStax, *Biology 2e*, [§9.2: Propagation of the Signal](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66379/index.cnxml), 2 November 2026. Explains protein activation, phosphorylation, phosphatases, and second messengers including cAMP and calcium.
+- OpenStax, *Biology 2e*, [§37.3: Regulation of Body Processes](https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes). [Source text and figure caption reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66629/index.cnxml), 2 November 2026. Describes insulin and glucagon, feedback regulating insulin release, and the accompanying glucose-regulation diagram.
+- OpenStax, *Biology 2e*, [§37.4: Regulation of Hormone Production](https://openstax.org/books/biology-2e/pages/37-4-regulation-of-hormone-production). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66630/index.cnxml), 2 November 2026. Explains negative feedback and the stimuli controlling hormone release.
 
 ## Starting points for references
 
