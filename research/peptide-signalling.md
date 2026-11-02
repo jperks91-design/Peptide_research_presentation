@@ -4,9 +4,25 @@ This note supports Stage 2 of the presentation. It introduces general peptide bi
 
 ## What is a peptide?
 
-A peptide is a chain of amino acids joined by **peptide bonds**. The number and order of amino acids, and the way the chain folds, influence its properties and interactions. Peptides are generally shorter than proteins, but there is no universally strict size boundary between the two.
+A peptide is a chain of **amino acids—the building blocks also used to make proteins**—joined by chemical links called **peptide bonds**.
 
-Peptides have diverse functions. Some act as chemical signals, while others have different roles. The examples below focus on signalling peptides.
+Think of a peptide as a string of beads: each bead represents an amino acid, and each connection represents a peptide bond. Different amino acids have different chemical properties, so both the number of “beads” and their order matter. They influence the chain's shape and how it interacts with other molecules.
+
+Peptides are generally shorter than proteins, although there is no universally strict dividing line. See [OpenStax, *Biology 2e*, §3.4: Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins) for background on amino acids, peptide bonds, and protein structure.
+
+Peptides have many functions. Some act as chemical messengers, carrying signals between cells. **Oxytocin, for example, is a signalling peptide made of nine amino acids.** The examples below focus on signalling peptides. See [OpenStax, *Biology 2e*, §37.1: Types of Hormones](https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones) for examples of peptide hormones.
+
+### Visual examples
+
+![Two amino acids join to form a peptide bond, with the resulting carbon–nitrogen bond highlighted in blue.](../presentation/assets/peptide-bond-formation.jpg)
+
+*Peptide bond formation: two amino acids become linked by a peptide bond, with water released. The blue box highlights the new bond. This diagram adds chemical detail to the “beads and connections” analogy.*
+
+![Bovine insulin shown as two chains of green circles representing amino acids, with separate disulfide bonds labelled S–S.](../presentation/assets/bovine-insulin-amino-acid-chains.jpg)
+
+*Optional real-world example: bovine insulin has two peptide chains. Each green circle represents an amino acid, labelled with its three-letter abbreviation. Connections along each chain are peptide bonds; the labelled S–S connections are separate disulfide bonds that help stabilise the structure. This is a sequence diagram, not a picture of the molecule's folded shape.*
+
+Both diagrams are reproduced unchanged from OpenStax, *Biology 2e*, §3.4 ([source text and captions](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66442/index.cnxml)). The source repository specifies **CC BY-NC-SA 4.0**. See the [asset credits and reuse terms](../presentation/assets/README.md) before reusing them.
 
 ## How can peptides communicate?
 
@@ -81,6 +97,11 @@ The **nucleolus** is a region inside the nucleus involved in producing component
 4. **Response:** show possible changes in cell activity and gene expression, and explain how peptide hormones fit in.
 
 **Transition:** “Peptides are not all the same. Their effects depend on their structure, where they go, their targets, and the cells they encounter.”
+
+## References consulted
+
+- OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins). [Source text and figure captions reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66442/index.cnxml), 2 November 2026. Supports the explanation of amino acids, peptide bonds, sequence, and structure; provides the two diagrams above.
+- OpenStax, *Biology 2e*, [§37.1: Types of Hormones](https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66626/index.cnxml), 2 November 2026. Identifies oxytocin as a peptide hormone and provides examples of peptide hormones of different sizes.
 
 ## Starting points for references
 
