@@ -41,7 +41,7 @@ The mechanism, receptor, clinical effectiveness, safety, and regulatory wording 
 
 ## Research links
 
-- [BPC-157 topic notes](../research/topics/bpc-157.md)
+- [BPC-157 topic notes](topics/bpc-157.md)
 - [Literature-search protocol, database queries, and completion checklist](../sources/bpc-157-literature-search.md)
 - [Source register](../sources/source-register.md)
 
