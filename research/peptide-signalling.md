@@ -35,6 +35,22 @@ flowchart LR
     E --> F["Gene expression may change"]
 ```
 
+## How is the signal reduced or stopped?
+
+Cells also have ways to control how strong a signal is and how long it lasts. In some pathways, activation can start processes that later reduce the same response. This is called **negative feedback**: part of the response acts to dampen the signalling pathway that produced it.
+
+```mermaid
+flowchart LR
+    A["Peptide binds receptor"] --> B["Cell signalling begins"]
+    B --> C["Cell response"]
+    B --> D["In some pathways:<br/>feedback mechanisms activate"]
+    D -->|"Dampens signalling"| B
+```
+
+Signals can also diminish when the peptide is removed or broken down, when a receptor becomes less responsive, or when processes inside the cell switch signalling molecules off. These are different ways of regulating a signal; they are not all necessarily negative feedback.
+
+The precise mechanisms and timing depend on the peptide, receptor, and cell. Binding does not automatically trigger a separate shutdown message in every pathway, and a reduction in signalling does not necessarily stop every effect immediately.
+
 ## Which receptors?
 
 There is no single receptor for all peptides. A peptide's target depends on its structure, and a cell's response depends on the receptors and signalling pathways it expresses. These are examples of natural signalling peptides:
