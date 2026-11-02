@@ -29,6 +29,8 @@ flowchart TD
 
 ### Stage 2: Discovery — understanding peptides
 
+See [Peptides and cell signalling](../research/peptide-signalling.md) for the background explanation, receptor examples, and suggested slide sequence.
+
 ```mermaid
 flowchart TD
     A["What is a peptide?<br/>A short chain of amino acids"] --> B["How do peptides communicate?<br/>Some act as signals between cells"]

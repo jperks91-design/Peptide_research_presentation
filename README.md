@@ -26,6 +26,8 @@ Keep the patient-reported overview brief, then use consistent questions for each
 
 Confirm the audience and available time when developing the slides. Peptides and related substances can be discussed together while making their differences clear. See the [presentation outline](presentation/outline.md) for details and transitions.
 
+For Stage 2 background, see [Peptides and cell signalling](research/peptide-signalling.md).
+
 ## Repository guide
 
 - [Research](research/README.md): topic notes and a reusable template.
