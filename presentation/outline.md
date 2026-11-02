@@ -15,6 +15,7 @@ flowchart TD
     A["Stage 1: Why are we having this talk?<br/>Context, purpose and key questions"] --> B["Stage 2: Discovery<br/>What peptides are and how they signal"]
     B --> C["Stage 3: Substances patients report taking<br/>Overview"]
     C --> D["Stage 4: Discuss each substance<br/>Reasons for use and evidence"]
+    D --> E["Stage 5: Hospital care<br/>Potential interactions with medicines and procedures"]
 ```
 
 ### Stage 1: Why are we having this talk?
@@ -53,6 +54,16 @@ For each selected substance, consider:
 - Its proposed effects and how it is believed to work.
 - What human evidence exists, where findings are preliminary, and what remains unknown.
 - Safety considerations and the relevant regulatory context.
+
+### Stage 5: Potential interactions with hospital care
+
+Examine whether the substances patients report taking may interact with medicines or procedures they receive in hospital, including anaesthesia and surgery where relevant. For each substance, consider:
+
+- Reported or plausible interactions with hospital medicines and procedures.
+- The strength and source of the evidence, and what remains unknown.
+- What information a clinical team may need about a patient's reported use when planning care.
+
+Distinguish documented interactions from theoretical concerns and gaps in evidence. Develop clinical considerations from reliable sources and relevant local guidance.
 
 ### Later stages
 
