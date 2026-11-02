@@ -26,8 +26,6 @@ Responses vary with the peptide and cell. They can include changes in metabolism
 
 Many extracellular peptide hormones bind to receptors on the **cell surface**. These peptides are often water-soluble and do not readily cross the fatty cell membrane on their own. Binding changes the receptor's activity and can initiate a signalling pathway inside the cell. The original peptide generally does not need to enter the cell for this to happen.
 
-Think of a doorbell: pressing a button outside can cause an effect inside without the person pressing it entering the building. This is a simplified analogy. Some peptides can enter cells, and some peptide–receptor complexes are taken into cells after binding.
-
 ```mermaid
 flowchart LR
     A["Peptide outside the cell"] --> B["Cell-surface receptor"]
