@@ -2,6 +2,7 @@
 
 | Topic | Citation or title | Link | Accessed | Evidence type and notes |
 | --- | --- | --- | --- | --- |
+| Nucleus, nucleolus, and protein production | OpenStax, *Biology 2e*, §4.3: Eukaryotic Cells | https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells; [reviewed source text](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66449/index.cnxml) | 2026-11-02 | Textbook; explains the nuclear envelope, nuclear pores, nucleolus, ribosomal subunits, and mRNA-directed protein synthesis. Used to distinguish crossing the plasma membrane from movement into and out of the nucleus. |
 | Endocrine hormone examples | OpenStax, *Biology 2e*, §37.5: Endocrine Glands | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands; [reviewed source text](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66631/index.cnxml) | 2026-11-02 | Textbook; background on the sources and physiological roles of glucagon, vasopressin, PTH, growth hormone, and ANP. Does not establish every receptor-specific mechanism in the examples table. |
 | Peptide receptors | NCBI Gene: GCGR | https://www.ncbi.nlm.nih.gov/gene/2642 | Not yet reviewed | Gene reference starting point for the glucagon receptor; verify the entry before finalising presentation citations. |
 | Peptide receptors | NCBI Gene: AVPR2 | https://www.ncbi.nlm.nih.gov/gene/554 | Not yet reviewed | Gene reference starting point for the vasopressin V2 receptor and renal water regulation. |

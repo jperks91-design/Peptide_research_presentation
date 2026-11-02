@@ -158,9 +158,49 @@ These examples do not establish the receptors, effects, or clinical evidence for
 
 ## Nucleus and nucleolus
 
-The **nucleus** is the compartment containing most of the cell's DNA. Signals initiated at the cell surface can influence gene expression in the nucleus without the original peptide entering it.
+### The cell membrane and the nuclear envelope are different barriers
 
-The **nucleolus** is a region inside the nucleus involved in producing components of ribosomes, which cells use to make proteins. It is not the usual initial binding site for an extracellular peptide hormone.
+The **plasma membrane** forms the cell's outer boundary. Inside the cell, the **nucleus** contains most of its DNA and is surrounded by a separate double membrane called the **nuclear envelope**. Nuclear pores control movement between the nucleus and the cytoplasm, the region outside the nucleus but inside the cell.
+
+The nucleus is where DNA is transcribed into RNA. One type, **messenger RNA (mRNA)**, carries instructions that ribosomes use to make proteins. Changing gene expression can increase or decrease the production of particular proteins, influencing the cell's activity. Regulating gene expression does not mean changing the DNA sequence.
+
+### How steroid hormones reach receptors inside the cell
+
+**Steroid hormones**, such as testosterone, cortisol, and oestrogens, are derived from cholesterol and are generally fat-soluble. This allows them to cross the lipid-rich plasma membrane and reach receptors inside the cell. Fat solubility permits access; **binding to a suitable receptor initiates signalling**.
+
+Depending on the hormone and receptor, the receptor may be in the cytoplasm or already in the nucleus. For receptors initially located in the cytoplasm, the activated hormone–receptor complex can move into the nucleus through nuclear pores. Other steroid receptors act within the nucleus after binding their hormone.
+
+In the classical pathway, the activated receptor interacts with regulatory regions of DNA and other proteins to increase or decrease transcription of particular genes. Changes in mRNA can then change protein production and cell function. For example, testosterone binds the androgen receptor, while cortisol binds the glucocorticoid receptor.
+
+This describes the classical gene-regulating pathway. Steroid hormones can also produce more rapid effects through other signalling mechanisms; their actions are not confined to this one sequence.
+
+### How peptide signals can also influence the nucleus
+
+Many peptide hormones bind to receptors on the cell surface. The receptor activates proteins or second messengers inside the cell, and these pathways can influence proteins called **transcription factors**, which regulate gene expression in the nucleus.
+
+**The peptide generally does not need to cross the plasma membrane or enter the nucleus for its signal to influence gene expression.** Both peptide and steroid hormone signals can therefore affect the nucleus, although they initiate signalling differently. Peptide signals can also change metabolism or secretion without first changing gene expression.
+
+```mermaid
+flowchart TD
+    A["Steroid hormone"] --> B["Crosses the plasma membrane"]
+    B --> C["Binds a receptor in the cytoplasm or nucleus"]
+    C --> D["Activated receptor regulates transcription in the nucleus"]
+    E["Peptide hormone"] --> F["Binds a cell-surface receptor"]
+    F --> G["Signalling pathways influence transcription factors"]
+    G --> H["Transcription factors regulate genes in the nucleus"]
+    D --> I["Changes in mRNA can change protein production"]
+    H --> I
+```
+
+*Simplified comparison of gene-regulating pathways. It shows possible routes to changes in gene expression, rather than every action of every hormone. An intracellular receptor may already be in the nucleus; it does not always travel there after binding.*
+
+### What does the nucleolus do?
+
+The **nucleolus** is a specialised region inside the nucleus. It helps produce and process **ribosomal RNA (rRNA)** and assemble the large and small **ribosomal subunits** from rRNA and proteins. These subunits are exported through nuclear pores to the cytoplasm, where they participate in making proteins. Ribosomes operate in the cytoplasm, including on the surface of the rough endoplasmic reticulum.
+
+The nucleus and nucleolus therefore have related but different roles: **the nucleus houses most of the DNA and supports gene transcription; the nucleolus helps build the machinery that makes proteins**. The nucleolus is not the usual initial binding site for extracellular peptide hormones or the usual site of classical steroid hormone receptor action.
+
+For background, see OpenStax, *Biology 2e*, [§4.3: Eukaryotic Cells](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) and [§37.2: How Hormones Work](https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work).
 
 ## How are peptides related to hormones?
 
@@ -186,6 +226,7 @@ For background, see OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.o
 
 ## References consulted
 
+- OpenStax, *Biology 2e*, [§4.3: Eukaryotic Cells](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66449/index.cnxml), 2 November 2026. Explains the nuclear envelope, nuclear pores, nucleolus, ribosomal subunits, and the relationship between mRNA and protein synthesis.
 - OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.org/books/biology-2e/pages/3-4-proteins). [Source text and figure captions reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66442/index.cnxml), 2 November 2026. Supports the explanation of amino acids, peptide bonds, sequence, and structure; provides the peptide-bond and bovine-insulin diagrams above.
 - OpenStax, *Biology 2e*, [§37.1: Types of Hormones](https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66626/index.cnxml), 2 November 2026. Identifies oxytocin as a peptide hormone and provides examples of peptide hormones of different sizes.
 - OpenStax, *Biology 2e*, [§9.1: Signaling Molecules and Cellular Receptors](https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors). [Source text and figure caption reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66378/index.cnxml), 2 November 2026. Defines endocrine, paracrine, and autocrine signalling and provides the chemical-signalling-routes diagram.
