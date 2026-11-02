@@ -130,13 +130,29 @@ For background on feedback control of hormone release, see [§37.4: Regulation o
 
 ## Which receptors?
 
-There is no single receptor for all peptides. A peptide's target depends on its structure, and a cell's response depends on the receptors and signalling pathways it expresses. These are examples of natural signalling peptides:
+There is no single receptor for all peptides. A peptide's target depends on its structure, and a cell's response depends on the receptors and signalling pathways it expresses. These are examples of natural peptide and protein messengers. **All the receptors listed below are located on the cell surface**, but they pass the signal into the cell in different ways.
 
-| Peptide | Receptor | Receptor type and location | Example role |
+| Peptide / protein messenger | Receptor | Receptor type | Example response |
 | --- | --- | --- | --- |
-| Insulin | Insulin receptor | Cell-surface receptor tyrosine kinase | Helps regulate how cells handle nutrients, including glucose. |
-| GLP-1 | GLP-1 receptor | Cell-surface G protein-coupled receptor | Helps regulate insulin release and other responses. |
-| Oxytocin | Oxytocin receptor | Cell-surface G protein-coupled receptor | Contributes to responses including uterine contractions and milk ejection. |
+| Insulin | [Insulin receptor (INSR)](https://www.ncbi.nlm.nih.gov/gene/3643) | Receptor tyrosine kinase | Helps regulate how cells handle nutrients, including glucose. |
+| GLP-1 | [GLP-1 receptor (GLP1R)](https://www.ncbi.nlm.nih.gov/gene/2740) | G protein-coupled receptor | Helps regulate insulin release and other responses. |
+| Oxytocin | [Oxytocin receptor (OXTR)](https://www.ncbi.nlm.nih.gov/gene/5021) | G protein-coupled receptor | Contributes to responses including uterine contractions and milk ejection. |
+| Glucagon | [Glucagon receptor (GCGR)](https://www.ncbi.nlm.nih.gov/gene/2642) | G protein-coupled receptor | Stimulates the liver to release glucose, helping raise blood glucose. |
+| Vasopressin / ADH | [Vasopressin V2 receptor (AVPR2)](https://www.ncbi.nlm.nih.gov/gene/554) | G protein-coupled receptor | Helps the kidneys retain water by increasing water-channel availability. |
+| Vasopressin / ADH | [Vasopressin V1a receptor (AVPR1A)](https://www.ncbi.nlm.nih.gov/gene/552) | G protein-coupled receptor | Can cause vascular smooth muscle contraction. |
+| Parathyroid hormone / PTH | [PTH type 1 receptor (PTH1R)](https://www.ncbi.nlm.nih.gov/gene/5745) | G protein-coupled receptor | Helps regulate calcium through effects on bone and kidneys. |
+| Growth hormone / GH | [Growth hormone receptor (GHR)](https://www.ncbi.nlm.nih.gov/gene/2690) | Cytokine receptor that activates associated enzymes, including JAK2 | Influences growth and metabolism, including stimulating IGF-1 production. |
+| IGF-1 | [IGF-1 receptor (IGF1R)](https://www.ncbi.nlm.nih.gov/gene/3480) | Receptor tyrosine kinase | Supports cell growth and survival. |
+| Atrial natriuretic peptide / ANP | [Natriuretic peptide receptor A (NPR1, also called GC-A)](https://www.ncbi.nlm.nih.gov/gene/4881) | Receptor guanylyl cyclase | Produces the second messenger cGMP, helping promote sodium and water excretion and blood-vessel relaxation. |
+| Somatostatin | Somatostatin receptors (SSTR1–5; [representative SSTR1 entry](https://www.ncbi.nlm.nih.gov/gene/6751)) | G protein-coupled receptors | Can inhibit hormone release, including growth hormone and insulin, depending on the receptor and tissue. |
+
+The two vasopressin rows illustrate an important point: **the same peptide can activate different receptor subtypes and produce different responses**. V2 receptors help regulate water retention in the kidneys, while V1a receptors can produce contraction in vascular smooth muscle.
+
+Cell-surface receptors are not all the same. Some activate G proteins, some activate associated enzymes, and others make second messengers directly. The response depends on both the receptor and the cell. For example, growth hormone's receptor activates associated enzymes rather than having its own intrinsic tyrosine kinase activity; ANP's receptor can directly generate cGMP.
+
+For a shorter presentation table, prioritise glucagon, vasopressin, growth hormone, and ANP alongside the existing examples. These provide familiar physiological roles and a range of receptor mechanisms.
+
+For background on their physiological roles, see OpenStax, *Biology 2e*, [§37.3: Regulation of Body Processes](https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes) and [§37.5: Endocrine Glands](https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands). The receptor links above are NCBI Gene reference starting points; their review status is recorded in the [source register](../sources/source-register.md).
 
 These examples do not establish the receptors, effects, or clinical evidence for the substances discussed later in the presentation. Assess each substance separately and identify uncertainty where its mechanism is not established.
 
@@ -178,11 +194,13 @@ For background, see OpenStax, *Biology 2e*, [§3.4: Proteins](https://openstax.o
 - OpenStax, *Biology 2e*, [§9.2: Propagation of the Signal](https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66379/index.cnxml), 2 November 2026. Explains protein activation, phosphorylation, phosphatases, and second messengers including cAMP and calcium.
 - OpenStax, *Biology 2e*, [§37.3: Regulation of Body Processes](https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes). [Source text and figure caption reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66629/index.cnxml), 2 November 2026. Describes insulin and glucagon, feedback regulating insulin release, and the accompanying glucose-regulation diagram.
 - OpenStax, *Biology 2e*, [§37.4: Regulation of Hormone Production](https://openstax.org/books/biology-2e/pages/37-4-regulation-of-hormone-production). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66630/index.cnxml), 2 November 2026. Explains negative feedback and the stimuli controlling hormone release.
+- OpenStax, *Biology 2e*, [§37.5: Endocrine Glands](https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands). [Source text reviewed](https://github.com/openstax/osbooks-biology-bundle/blob/5ae2f953cfe924469a6618578a00b3160439fc43/modules/m66631/index.cnxml), 2 November 2026. Background on the sources and physiological roles of hormones including glucagon, vasopressin, PTH, growth hormone, and ANP; receptor-specific references are listed separately in the source register.
 
 ## Starting points for references
 
 These authoritative reference links are starting points for checking the biology above. They have not yet been accessed and reviewed for this project; check the relevant pages and add appropriate citations before using the material in a presentation.
 
 - NCBI Gene: [INSR, insulin receptor](https://www.ncbi.nlm.nih.gov/gene/3643); [GLP1R, GLP-1 receptor](https://www.ncbi.nlm.nih.gov/gene/2740); [OXTR, oxytocin receptor](https://www.ncbi.nlm.nih.gov/gene/5021).
+- NCBI Gene, additional receptor examples: [GCGR](https://www.ncbi.nlm.nih.gov/gene/2642), [AVPR2](https://www.ncbi.nlm.nih.gov/gene/554), [AVPR1A](https://www.ncbi.nlm.nih.gov/gene/552), [PTH1R](https://www.ncbi.nlm.nih.gov/gene/5745), [GHR](https://www.ncbi.nlm.nih.gov/gene/2690), [IGF1R](https://www.ncbi.nlm.nih.gov/gene/3480), [NPR1](https://www.ncbi.nlm.nih.gov/gene/4881), and [SSTR1](https://www.ncbi.nlm.nih.gov/gene/6751), a representative somatostatin receptor subtype.
 - National Human Genome Research Institute: [Nucleolus](https://www.genome.gov/genetics-glossary/Nucleolus).
 - OpenStax, *Anatomy and Physiology 2e*: [Hormones](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones).
