@@ -13,7 +13,7 @@ What are peptides, how do some communicate with cells, and what evidence support
 ```mermaid
 flowchart TD
     A["Stage 1: Why are we having this talk?<br/>Context, purpose and key questions"] --> B["Stage 2: Discovery<br/>What peptides are and how they signal"]
-    B --> C["Next: Explore the substances<br/>and the evidence for their proposed effects"]
+    B --> C["Stage 3: Substances patients are presenting with<br/>Uses, evidence and safety"]
 ```
 
 ### Stage 1: Why are we having this talk?
@@ -38,9 +38,22 @@ Explain that a peptide describes a molecule's structure, while a hormone describ
 
 **Transition:** “Now that we understand how some peptides act as signals, we can look at the substances themselves and ask what evidence exists for their proposed effects.”
 
+### Stage 3: Substances patients are presenting with
+
+Discuss the popular peptides and related substances patients have been presenting with. Select examples based on the presenter's experience; the repository's topic list is a starting point, not a verified list of prevalence.
+
+For each selected substance, consider:
+
+- What it is and why patients may be using it.
+- Its proposed effects and how it is believed to work.
+- What human evidence exists, where findings are preliminary, and what remains unknown.
+- Safety considerations and the relevant regulatory context.
+
+Confirm the identity of each substance and distinguish peptides from other substances. Avoid identifiable patient details in presentation examples.
+
 ### Later stages
 
-To be developed: the individual substances, evidence, safety and regulatory context, limitations, and conclusions.
+To be developed: conclusions and any additional topics.
 
 ## Key findings and limitations
 
